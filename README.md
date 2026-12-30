@@ -1,2 +1,2 @@
 # Config-TESTE
-Novo teste no repositório.
+Novo repositório de configurações em testes.
